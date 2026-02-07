@@ -113,25 +113,47 @@ npm start
 ## 🏗️ Project Structure
 
 ```
-ai-research-copilot-gemini3/
-├── backend/
-│   ├── main.py                 # Flask API server
-│   ├── services/
-│   │   └── gemini_service.py   # Gemini 3 integration
-│   ├── models.py               # Data models
-│   ├── utils.py                # Utility functions
-│   ├── requirements.txt        # Python dependencies
-│   └── .env                    # Environment variables
+ai-research-copilot/
+│
 ├── frontend/
+│   ├── node_modules/              (generated after npm install)
+│   ├── public/
 │   ├── src/
-│   │   ├── App.js              # Main React component
-│   │   ├── components/         # UI components
-│   │   └── styles/             # CSS/Tailwind styles
-│   ├── package.json            # Node dependencies
-│   └── public/                 # Static assets
-└── README.md
+│   │   ├── api/
+│   │   │   └── client.js          # Axios API client
+│   │   ├── components/
+│   │   │   ├── ChatPanel.jsx      # Refinement chat interface
+│   │   │   ├── CodeViewer.jsx     # Code display with syntax highlighting
+│   │   │   ├── ExperimentPlan.jsx # Display experiment cards
+│   │   │   └── UploadPDF.jsx      # PDF upload component
+│   │   ├── pages/
+│   │   │   ├── Home.jsx           # Project list and creation
+│   │   │   └── ProjectDetail.jsx  # Project workspace with tabs
+│   │   ├── App.jsx                # Main app with routing
+│   │   ├── index.css              # Tailwind directives
+│   │   └── main.jsx               # Entry point
+│   ├── .gitignore
+│   ├── index.html                 # HTML entry point
+│   ├── package.json               # Dependencies
+│   ├── postcss.config.js          # PostCSS config (optional)
+│   ├── tailwind.config.js         # Tailwind configuration
+│   └── vite.config.js             # Vite configuration
+│
+├── backend/
+│   ├── uploads/                   (created at runtime for file storage)
+│   ├── venv/                      (created after python -m venv venv)
+│   ├── .env                       # Environment variables
+│   ├── .env.example               # Template for environment variables
+│   ├── .gitignore
+│   ├── gemini_service.py          # Gemini 3 API integration
+│   ├── main.py                    # FastAPI app with endpoints
+│   ├── models.py                  # Pydantic models
+│   ├── requirements.txt           # Python dependencies
+│   └── utils.py                   # Helper functions
+│
+├── .gitignore                     # Root gitignore
+└── README.md                      # Project documentation
 ```
-
 ## 🌟 Why Gemini 3?
 
 This project specifically uses **Gemini 3** for:
