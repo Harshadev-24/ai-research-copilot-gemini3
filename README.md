@@ -108,7 +108,7 @@ npm start
 
 ## 🎥 Demo
 
-[Add your demo video/GIF here]
+[[Demo](https://youtu.be/IGJLsV_QxYM)]
 
 ## 🏗️ Project Structure
 
